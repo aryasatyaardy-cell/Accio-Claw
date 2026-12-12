@@ -4,6 +4,10 @@ A claw mechanism that use extended claw mechanism that include ESP32 Cam on top 
 
 ## Devlog
 
+Finished the bottom part
+
+<img width="626" height="611" alt="image" src="https://github.com/user-attachments/assets/78a1bf68-fee5-4cdb-8686-6dd2e85d98b2" />
+
 Ok, a lil upgrade, this took an hour dawg
 
 <img width="584" height="368" alt="image" src="https://github.com/user-attachments/assets/637e333e-2aed-498f-954f-f2d5a08be63b" />
