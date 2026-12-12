@@ -1,8 +1,14 @@
-# Accio Claw
+<img width="584" height="368" alt="image" src="https://github.com/user-attachments/assets/9cefd8d8-c69b-4fe7-98d5-05f93921102b" /># Accio Claw
 A claw mechanism that use extended claw mechanism that include ESP32 Cam on top of it so the claw can be used for grabbing and as the eye
 
 
 ## Devlog
+
+Ok, a lil upgrade, this took an hour dawg
+
+<img width="584" height="368" alt="image" src="https://github.com/user-attachments/assets/637e333e-2aed-498f-954f-f2d5a08be63b" />
+
+
 First go at 4 claw mechanism
 
 <img width="539" height="456" alt="image" src="https://github.com/user-attachments/assets/1ba333d5-b214-4af8-8de0-dbb5ce8e6a55" />
