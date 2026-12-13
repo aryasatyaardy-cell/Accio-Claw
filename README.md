@@ -4,6 +4,10 @@ A claw mechanism that use extended claw mechanism that include ESP32 Cam on top 
 
 ## Devlog
 
+Added extension to the back, the last linkage is near, I just need to 3D print it after
+
+<img width="1104" height="582" alt="image" src="https://github.com/user-attachments/assets/da4df685-4a30-4e2c-b14b-1fd81bc74a68" />
+
 Finished the bottom part
 
 <img width="626" height="611" alt="image" src="https://github.com/user-attachments/assets/78a1bf68-fee5-4cdb-8686-6dd2e85d98b2" />
