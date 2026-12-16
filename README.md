@@ -1,5 +1,18 @@
 # Accio Claw
-A claw mechanism that use extended claw mechanism that include ESP32 Cam on top of it so the claw can be used for grabbing and as the eye
+A claw mechanism that use extended claw mechanism that can be used for grabbing stuff, it have 2 degree of freedom
+
+## Part used
+For the claw it self, it use 3 180° servo, 2 for the limbs/link and one for the claw itself
+
+You can use any micro controller such as ESP32, ARDUINO UNO, Raserry Pi, etc to controll the servos, but I reccomend using PCA9685 as servo driver because it reduce the connection to you microcontroller down to 2 GPIO because it communicate with SDA and SCL only
+
+## Structure
+If you use PCA9685
+1. Connect servos to PCA9685
+2. Connect PCA9685 to microcontroller (SDA, SCL, 3.3v and GND)
+3. Connect 5v-6v power supply to PCA9685 to power the servo
+
+And you're done!
 
 
 ## Devlog
