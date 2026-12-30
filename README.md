@@ -24,6 +24,16 @@ And you're done!
 
 *PS: It'seasier to use 180° servo as you can set the degree accurately but it's up to u cus 360° servo is more flexible
 
+## Hyperlinks
+*  [BOM.csv](https://github.com/aryasatyaardy-cell/Accio-Claw/blob/main/BOM.csv)
+*  [PrintFiles.STEP](https://github.com/aryasatyaardy-cell/Accio-Claw/tree/main/Burger%20claw)
+
+
+
+
+
+
+
 ## Devlog
 
 Added extension to the back, the last linkage is near, I just need to 3D print it after
