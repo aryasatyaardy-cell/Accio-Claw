@@ -14,8 +14,8 @@ For the claw it self, it use 3 180° servo, 2 for the limbs/link and one for the
 
 You can use any micro controller such as ESP32, ARDUINO UNO, Raserry Pi, etc to controll the servos, but I reccomend using PCA9685 as servo driver because it reduce the connection to you microcontroller down to 2 GPIO because it communicate with SDA and SCL only
 
-## Structure
-If you use PCA9685
+## Wiring structure
+If you use PCA9685 (but honestly, why, cus this only need 2 servos)
 1. Connect servos to PCA9685
 2. Connect PCA9685 to microcontroller (SDA, SCL, 3.3v and GND)
 3. Connect 5v-6v power supply to PCA9685 to power the servo
