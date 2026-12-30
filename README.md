@@ -1,5 +1,13 @@
 # Accio Claw
-A claw mechanism that use extended claw mechanism that can be used for grabbing stuff, it have 2 degree of freedom
+A claw mechanism that use extended claw mechanism that can be used for grabbing stuff
+
+<img width="726" height="685" alt="image" src="https://github.com/user-attachments/assets/832348ae-0c5f-41c0-b6ea-f5d90278dc14" />
+
+With MG90S servo
+
+<img width="726" height="685" alt="image" src="https://github.com/user-attachments/assets/6125a914-cf5c-4fe6-9eca-ace093132034" />
+
+Without MG90S servo
 
 ## Part used
 For the claw it self, it use 3 180° servo, 2 for the limbs/link and one for the claw itself
@@ -14,6 +22,7 @@ If you use PCA9685
 
 And you're done!
 
+*PS: It'seasier to use 180° servo as you can set the degree accurately but it's up to u cus 360° servo is more flexible
 
 ## Devlog
 
