@@ -1,0 +1,18 @@
+Electronics,,,,,
+Part,Qty,Price,Total,Links,Notes
+"MG90S servo, 180°",2,4.2,8.4,https://www.amazon.com/MG90S-Digital-Servo-Micro-Aluminum/dp/B0HJ1TGFXH/ref=sr_1_8?crid=1D9FN7DK1IRQ8&dib=eyJ2IjoiMSJ9.yzfcYdhTBPPdi4t7zgjRNOfDd5MMPguLgeSgVDRC-Fxv2o7mKg6Yhz8V9xByUoEPvvYI79OIthgK8s7uIlEdSqEEjidvB2ItuYtwTEqM7vCAAqWUJSVyZwLMys039aApclTX8rPCisz46KdQlnvyK8rXUZPNNVZMG-LObddZa1TiJ5_SIkZHgtB3tRKYUdrarKBTKkfYsPo_WgQncHf8jR9RpiGWXridPTmDHth6bXMnD2VwbAjhcqIXnyqJwg6SxPp5S_gSZm1mLgE4-M3KTXuy8QQdOPvoY8l5iKkdAV8.L12m0EJsop2-Xz9mCc3_pk4HNd-A79tOOx7TxJb5JYg&dib_tag=se&keywords=1pcs%2BMicro%2Bservo%2C%2B180%C2%B0%2BMG90S&qid=1798594956&sprefix=1pcmicro%2Bservo%2C%2B180%2Bmg90s%2Caps%2C403&sr=8-8&th=1,For the claw
+"Microcontroller (ESP32, Arduino Uno, etc.) but the price listed here is ESP32",1,6.67,6.67,https://www.amazon.com/ELEGOO-ESP-WROOM-32-Development-Bluetooth-Microcontroller/dp/B0D8T53CQ5/ref=sr_1_1?crid=2EQTBU7Q3TNT2&dib=eyJ2IjoiMSJ9.6cCf8XKAWBaMrdbLdARVptdrt_fN8lrRyb-LghxdvfTRZetyJvgaA5Ewd2Co-YGOVSlUb4wJ_ckjc0gXbKcu4CgiZlbKGC0vurYDwMeGMt2RL-SYusiAEvlK_5RXXD-E4LljFA6uviA60dBWePGJH1JgqrFh4IcQ6BX2fKWFnmfsu3S2zr_9rFd3xGmjRjK3uKAXrA7jJXk5CDRL4yonnMANhBguMuBLDFK_HYUBY-g.wt6iVs_AAYZioxCZ2iVbMrbmZUWVnVT4WWP-x5yDasc&dib_tag=se&keywords=esp32&qid=1798597921&sprefix=esp32%2Caps%2C408&sr=8-1,Any will do
+PCA9685 servo driver,1,6.59,6.59,https://www.amazon.com/Dorhea-PCA9685-Interface-Controller-Raspberry/dp/B07RMTN4NZ/ref=sr_1_2?crid=1T28M960QK0LB&dib=eyJ2IjoiMSJ9.xf0cLt4Y7cM-84h5woyvAyQmfx8YqGokLjTrumaMk8r7AsSp14cha5ZH9hntl7CS_cuZJ3cf5HuYuxGSD9DU0BVkN6x4anbetvwtrsyywF1nU34bAGm2-M-PZaoReqZEZh-YZoGbXeQJyUq8YBLvp65E20csMKJomm-rjBlSRdKxKkTKq7oa-NI-gcvBjQCgEJxGZIs8gACqI2gkm8RiJMor5kekeLjpmIyKPnO8sMk.3-o9274rJ-K1K6rdUOx19JYMS79sLEQsBtwYQwoDktg&dib_tag=se&keywords=PCA9685%2B16-channel%2Bservo%2Bdriver&qid=1798594733&sprefix=esp32%2Bs3%2B16%2Caps%2C415&sr=8-2&th=1,Optional frfr
+Jumper wires (listed per pack in this BOM),1,6.89,6.89,https://www.amazon.com/Elegoo-EL-CP-004-Multicolored-Breadboard-arduino/dp/B01EV70C78/ref=sr_1_1?crid=N85VIZZ0KQUE&dib=eyJ2IjoiMSJ9.QGbaFF62mgZ1Tf0J7CajkMLozJc0dshFcrmAmcYlRqTWp1nT4jh2Tadk6jJ11QFqRtnZFFJS7etFj1AU0PEhlAwy8JM9FU33_liseUaJwhE8JubxZeGXgwki-w_lmDkmyVH2EBpFzOCfLu0Px-MZ7eaIBw2GB5lDlxPE03D7NK6KUfLJo590aaZRLW7-MQtbvTEObM46j9rSNBHRY1TpLTu__zf79GS2Ug8EesYQ2-c.7efXyT3FRV-JneHeXE6LZbDZyiqjL6M1HaFSWJbUWLc&dib_tag=se&keywords=jumper%2Bwire%2Bmale%2Bto%2Bfemale&qid=1798595581&sprefix=jumper%2Bwire%2Bmale%2Bto%2Bfem%2Caps%2C436&sr=8-1&th=1,for signal and power
+Total,5,24.35,28.55,,
+,,,,,
+,,,,,
+3D-printed parts (STEP files in the Burger claw folder),,,,,
+Part,Qty,Files,,,
+Middle,4,"Burger claw - Middle, (1) to (3)",,,
+Middle front,4,"Burger claw - Middle fromt, (1) to (3)",,,
+"Part 1, flat link",3,"Burger claw - Part 1, (1), (2)",,,
+Part 1 (3),1,Burger claw - Part 1 (3),,,
+Part 1 (4),1,Burger claw - Part 1 (4),,,
+Shaft,8,"Burger claw - Shaft, (1) to (7)",,,
+Side shaft thing,2,"Burger claw - Side shaft thing, (1)",,,
